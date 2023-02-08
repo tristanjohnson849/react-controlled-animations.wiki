@@ -1,1 +1,3 @@
-Welcome to the react-controlled-animations wiki!
+# react-controlled-animations
+
+Utilities for declaratively controlling animations through React hooks
