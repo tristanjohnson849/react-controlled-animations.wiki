@@ -15,7 +15,7 @@
 
 ### AnimatedToggleState
 
-Ƭ **AnimatedToggleState**<`E`\>: readonly [`boolean`, () => `void`, `Ref`<`E`\>, [`ToggleAnimations`](../wiki/hooks.useAnimatedToggle#toggleanimations) \| ``null``]
+Ƭ **AnimatedToggleState**<`E`\>: readonly [`boolean`, () => `void`, [`AnimatedRef`](../wiki/hooks.useAnimatedRef.AnimatedRef)<`E`\>, [`ToggleAnimations`](../wiki/hooks.useAnimatedToggle#toggleanimations) \| ``null``]
 
 #### Type parameters
 
@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[hooks/useAnimatedToggle.ts:10](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/hooks/useAnimatedToggle.ts#L10)
+[hooks/useAnimatedToggle.ts:11](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useAnimatedToggle.ts#L11)
 
 ___
 
@@ -35,13 +35,13 @@ ___
 
 #### Defined in
 
-[hooks/useAnimatedToggle.ts:5](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/hooks/useAnimatedToggle.ts#L5)
+[hooks/useAnimatedToggle.ts:6](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useAnimatedToggle.ts#L6)
 
 ## Functions
 
 ### default
 
-▸ **default**<`E`\>(`initialState?`, `initialAnimationState?`): [`AnimatedToggleState`](../wiki/hooks.useAnimatedToggle#animatedtogglestate)<`E`\>
+▸ **default**<`E`\>(`initialState?`, `initialanimationName?`): [`AnimatedToggleState`](../wiki/hooks.useAnimatedToggle#animatedtogglestate)<`E`\>
 
 Hook to create a boolean toggle state that animates when toggled
 
@@ -56,7 +56,7 @@ Hook to create a boolean toggle state that animates when toggled
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `initialState` | `boolean` | `false` |  |
-| `initialAnimationState` | [`ToggleAnimations`](../wiki/hooks.useAnimatedToggle#toggleanimations) | `null` | if provided, will toggle away from initialState when the togglingElementRef is first set |
+| `initialanimationName` | [`ToggleAnimations`](../wiki/hooks.useAnimatedToggle#toggleanimations) | `null` | if provided, will toggle away from initialState when the togglingElementRef is first set |
 
 #### Returns
 
@@ -66,4 +66,4 @@ Hook to create a boolean toggle state that animates when toggled
 
 #### Defined in
 
-[hooks/useAnimatedToggle.ts:37](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/hooks/useAnimatedToggle.ts#L37)
+[hooks/useAnimatedToggle.ts:38](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useAnimatedToggle.ts#L38)

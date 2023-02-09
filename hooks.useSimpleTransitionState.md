@@ -14,7 +14,7 @@
 
 ### SimpleTransitionState
 
-Ƭ **SimpleTransitionState**<`S`, `E`\>: readonly [`S`, (`nextState`: `SetStateAction`<`S`\>, `animate?`: `boolean`) => `void`, `Ref`<`E`\>, `boolean`]
+Ƭ **SimpleTransitionState**<`S`, `E`\>: readonly [`S`, (`nextState`: `SetStateAction`<`S`\>, `animate?`: `boolean`) => `void`, [`AnimatedRef`](../wiki/hooks.useAnimatedRef.AnimatedRef)<`E`\>, `boolean`]
 
 #### Type parameters
 
@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[hooks/useSimpleTransitionState.ts:5](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/hooks/useSimpleTransitionState.ts#L5)
+[hooks/useSimpleTransitionState.ts:6](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useSimpleTransitionState.ts#L6)
 
 ## Functions
 
@@ -51,7 +51,7 @@ This is a simplified version of useAnimatedTransitionState where only one animat
 
 #### Defined in
 
-[hooks/useSimpleTransitionState.ts:33](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/hooks/useSimpleTransitionState.ts#L33)
+[hooks/useSimpleTransitionState.ts:34](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useSimpleTransitionState.ts#L34)
 
 ▸ **default**<`S`, `E`\>(`initialState`, `initialTransitioning?`, `onTransitionEnd?`): [`SimpleTransitionState`](../wiki/hooks.useSimpleTransitionState#simpletransitionstate)<`S`, `E`\>
 
@@ -81,4 +81,4 @@ This is a simplified version of useAnimatedTransitionState where only one animat
 
 #### Defined in
 
-[hooks/useSimpleTransitionState.ts:37](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/hooks/useSimpleTransitionState.ts#L37)
+[hooks/useSimpleTransitionState.ts:38](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useSimpleTransitionState.ts#L38)

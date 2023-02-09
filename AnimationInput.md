@@ -20,27 +20,27 @@
 
 ### AnimationInput
 
-Ƭ **AnimationInput**: `Keyframe`[] \| [`NormalizedAnimation`](../wiki/AnimationInput.NormalizedAnimation) \| { `keyframes`: `Keyframe`[] ; `options`: [`AnimationOptions`](../wiki/AnimationInput#animationoptions)  }
+Ƭ **AnimationInput**: `Keyframe`[] \| [`NormalizedAnimation`](../wiki/AnimationInput.NormalizedAnimation) \| { `keyframes`: `Keyframe`[] ; `options`: `number` \| [`AnimationOptions`](../wiki/AnimationInput#animationoptions)  }
 
 #### Defined in
 
-[AnimationInput.ts:8](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/AnimationInput.ts#L8)
+[AnimationInput.ts:10](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/AnimationInput.ts#L10)
 
 ___
 
 ### AnimationOptions
 
-Ƭ **AnimationOptions**: `number` \| `KeyframeAnimationOptions`
+Ƭ **AnimationOptions**: `Omit`<`KeyframeAnimationOptions`, ``"iterations"``\> & { `iterations?`: `number` \| ``"Infinity"``  }
 
 #### Defined in
 
-[AnimationInput.ts:6](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/AnimationInput.ts#L6)
+[AnimationInput.ts:1](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/AnimationInput.ts#L1)
 
 ___
 
 ### AnimationsByName
 
-Ƭ **AnimationsByName**<`A`\>: `Record`<`A`, [`AnimationInput`](../wiki/AnimationInput#animationinput)\>
+Ƭ **AnimationsByName**<`A`\>: `Record`<`A`, [`AnimationInput`](../wiki/AnimationInput#animationinput) \| ``null``\>
 
 #### Type parameters
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[AnimationInput.ts:27](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/AnimationInput.ts#L27)
+[AnimationInput.ts:29](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/AnimationInput.ts#L29)
 
 ## Functions
 
@@ -70,4 +70,4 @@ ___
 
 #### Defined in
 
-[AnimationInput.ts:16](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/AnimationInput.ts#L16)
+[AnimationInput.ts:18](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/AnimationInput.ts#L18)

@@ -4,16 +4,16 @@
 
 ### Functions
 
-- [persistedAnimation](../wiki/animationInputMappers#persistedanimation)
+- [toPersistedAnimation](../wiki/animationInputMappers#topersistedanimation)
 - [toSimpleTransitionAnimations](../wiki/animationInputMappers#tosimpletransitionanimations)
 - [toToggleAnimations](../wiki/animationInputMappers#totoggleanimations)
 - [toTransitionAnimation](../wiki/animationInputMappers#totransitionanimation)
 
 ## Functions
 
-### persistedAnimation
+### toPersistedAnimation
 
-▸ **persistedAnimation**(`toPersist`): [`NormalizedAnimation`](../wiki/AnimationInput.NormalizedAnimation)
+▸ **toPersistedAnimation**(`toPersist`): [`NormalizedAnimation`](../wiki/AnimationInput.NormalizedAnimation)
 
 Returns an edited animation that runs it's last keyframe infinitely (until interrupted)
 Useful for controlled animations that are tied to state rather than transitions
@@ -34,7 +34,7 @@ The edits are:
 
 #### Defined in
 
-[animationInputMappers.ts:14](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/animationInputMappers.ts#L14)
+[animationInputMappers.ts:20](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/animationInputMappers.ts#L20)
 
 ___
 
@@ -58,7 +58,7 @@ See useSimpleTransitionState!
 
 #### Defined in
 
-[animationInputMappers.ts:80](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/animationInputMappers.ts#L80)
+[animationInputMappers.ts:86](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/animationInputMappers.ts#L86)
 
 ___
 
@@ -83,7 +83,7 @@ The edits are:
 
 #### Defined in
 
-[animationInputMappers.ts:62](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/animationInputMappers.ts#L62)
+[animationInputMappers.ts:68](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/animationInputMappers.ts#L68)
 
 ___
 
@@ -109,4 +109,4 @@ The edits are:
 
 #### Defined in
 
-[animationInputMappers.ts:46](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/animationInputMappers.ts#L46)
+[animationInputMappers.ts:52](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/animationInputMappers.ts#L52)

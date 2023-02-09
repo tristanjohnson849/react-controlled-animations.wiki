@@ -1,10 +1,10 @@
-# Module: lib/hooks/useIsHovered
+# Module: hooks/useIsHovered
 
 ## Table of contents
 
 ### Functions
 
-- [default](../wiki/lib.hooks.useIsHovered#default)
+- [default](../wiki/hooks.useIsHovered#default)
 
 ## Functions
 
@@ -28,4 +28,4 @@ readonly [`boolean`, `Ref`<`E`\>]
 
 #### Defined in
 
-[lib/hooks/useIsHovered.ts:8](https://github.com/tristanjohnson849/react-controlled-animations/blob/699e18a/src/lib/hooks/useIsHovered.ts#L8)
+[hooks/useIsHovered.ts:8](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useIsHovered.ts#L8)

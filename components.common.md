@@ -2,6 +2,10 @@
 
 ## Table of contents
 
+### Interfaces
+
+- [NonHTMLAnimatedProps](../wiki/components.common.NonHTMLAnimatedProps)
+
 ### Type Aliases
 
 - [AnimatedProps](../wiki/components.common#animatedprops)
@@ -18,7 +22,7 @@
 
 ### AnimatedProps
 
-Ƭ **AnimatedProps**<`A`, `T`\>: `NonHTMLAnimatedProps`<`A`\> & `Omit`<[`TagHTMLAttributes`](../wiki/components.common#taghtmlattributes)<`T`\>, ``"onAnimationEnd"``\>
+Ƭ **AnimatedProps**<`A`, `T`\>: [`NonHTMLAnimatedProps`](../wiki/components.common.NonHTMLAnimatedProps)<`A`, `T`\> & `Omit`<[`TagHTMLAttributes`](../wiki/components.common#taghtmlattributes)<`T`\>, ``"onAnimationEnd"``\>
 
 Standard Props for an animated element. Includes the HTMLAttributes for the given Tag delegate, replacing the onAnimationEnd signature
 
@@ -31,7 +35,7 @@ Standard Props for an animated element. Includes the HTMLAttributes for the give
 
 #### Defined in
 
-[components/common.ts:62](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/components/common.ts#L62)
+[components/common.ts:60](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/components/common.ts#L60)
 
 ___
 
@@ -44,13 +48,13 @@ Excludes tags that extend React.SVGProps
 
 #### Defined in
 
-[components/common.ts:14](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/components/common.ts#L14)
+[components/common.ts:14](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/components/common.ts#L14)
 
 ___
 
 ### TagHTMLAttributes
 
-Ƭ **TagHTMLAttributes**<`T`\>: `JSX.IntrinsicElements`[`T`] extends `React.DetailedHTMLProps`<infer A, `any`\> ? `A` : `never`
+Ƭ **TagHTMLAttributes**<`T`\>: `HTMLAttributes`<[`TagHTMLElement`](../wiki/components.common#taghtmlelement)<`T`\>\> & `JSX.IntrinsicElements`[`T`] extends `React.DetailedHTMLProps`<infer A, `any`\> ? `A` : `never`
 
 TagHTMLAttributes<"a"> is equivalent to React.AnchorHTMLAttributes<HTMLAnchorElement>
 
@@ -62,15 +66,15 @@ TagHTMLAttributes<"a"> is equivalent to React.AnchorHTMLAttributes<HTMLAnchorEle
 
 #### Defined in
 
-[components/common.ts:30](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/components/common.ts#L30)
+[components/common.ts:31](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/components/common.ts#L31)
 
 ___
 
 ### TagHTMLElement
 
-Ƭ **TagHTMLElement**<`T`\>: `JSX.IntrinsicElements`[`T`] extends `React.DetailedHTMLProps`<`any`, infer E\> ? `E` : `never`
+Ƭ **TagHTMLElement**<`T`\>: `HTMLElement` & `JSX.IntrinsicElements`[`T`] extends `React.DetailedHTMLProps`<`any`, infer E\> ? `E` : `never`
 
-TagHTMLElement<"button"> is equivalent to HTMLButtonElement
+TagHTMLElement<"a"> is equivalent to HTMLAnchorElement
 
 #### Type parameters
 
@@ -80,7 +84,7 @@ TagHTMLElement<"button"> is equivalent to HTMLButtonElement
 
 #### Defined in
 
-[components/common.ts:19](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/components/common.ts#L19)
+[components/common.ts:19](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/components/common.ts#L19)
 
 ## Functions
 
@@ -89,6 +93,8 @@ TagHTMLElement<"button"> is equivalent to HTMLButtonElement
 ▸ **mergeRefs**<`E`\>(`ref1`, `ref2`): `React.ForwardedRef`<`E`\>
 
 Useful for tracking both a forwardedRef and a local ref
+
+If both refs are AnimatedRef, returns the first since AnimatedRefs should be unique
 
 #### Type parameters
 
@@ -111,7 +117,7 @@ a new ref that manages both given refs as one
 
 #### Defined in
 
-[components/common.ts:83](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/components/common.ts#L83)
+[components/common.ts:83](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/components/common.ts#L83)
 
 ___
 
@@ -140,4 +146,4 @@ Helper to update a ref (either CallbackRef or RefObject) to the given next value
 
 #### Defined in
 
-[components/common.ts:68](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/components/common.ts#L68)
+[components/common.ts:66](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/components/common.ts#L66)

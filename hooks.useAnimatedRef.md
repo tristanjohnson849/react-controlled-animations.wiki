@@ -1,16 +1,21 @@
-# Module: lib/hooks/useAnimatingRef
+# Module: hooks/useAnimatedRef
 
 ## Table of contents
 
+### Interfaces
+
+- [AnimatedRef](../wiki/hooks.useAnimatedRef.AnimatedRef)
+
 ### Functions
 
-- [default](../wiki/lib.hooks.useAnimatingRef#default)
+- [default](../wiki/hooks.useAnimatedRef#default)
+- [isAnimatedRef](../wiki/hooks.useAnimatedRef#isanimatedref)
 
 ## Functions
 
 ### default
 
-▸ **default**<`A`, `E`\>(`currentAnimation`, `onAnimationEnd?`): `Ref`<`E`\>
+▸ **default**<`A`, `E`\>(`currentAnimation`, `onAnimationEnd?`): [`AnimatedRef`](../wiki/hooks.useAnimatedRef.AnimatedRef)<`E`\>
 
 Low-level hook to useRef that will animate the ref'd HTML element with the given currentAnimation name
 
@@ -34,10 +39,36 @@ Note: will interrupt and play a new animation if the animations stored at data-a
 
 #### Returns
 
-`Ref`<`E`\>
+[`AnimatedRef`](../wiki/hooks.useAnimatedRef.AnimatedRef)<`E`\>
 
 react Ref to be assigned to the Animated element
 
 #### Defined in
 
-[lib/hooks/useAnimatingRef.ts:17](https://github.com/tristanjohnson849/react-controlled-animations/blob/699e18a/src/lib/hooks/useAnimatingRef.ts#L17)
+[hooks/useAnimatedRef.ts:34](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useAnimatedRef.ts#L34)
+
+___
+
+### isAnimatedRef
+
+▸ **isAnimatedRef**<`E`\>(`ref`): ref is AnimatedRef<E\>
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `E` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ref` | `Ref`<`E`\> | React Ref that is possibly Animated |
+
+#### Returns
+
+ref is AnimatedRef<E\>
+
+#### Defined in
+
+[hooks/useAnimatedRef.ts:18](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/hooks/useAnimatedRef.ts#L18)

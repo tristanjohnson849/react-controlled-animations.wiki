@@ -17,14 +17,14 @@
 
 #### Defined in
 
-[AnimationInput.ts:2](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/AnimationInput.ts#L2)
+[AnimationInput.ts:6](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/AnimationInput.ts#L6)
 
 ___
 
 ### options
 
-• **options**: `KeyframeAnimationOptions`
+• **options**: [`AnimationOptions`](../wiki/AnimationInput#animationoptions)
 
 #### Defined in
 
-[AnimationInput.ts:3](https://github.com/tristanjohnson849/react-controlled-animations/blob/1674950/src/lib/AnimationInput.ts#L3)
+[AnimationInput.ts:7](https://github.com/tristanjohnson849/react-controlled-animations/blob/2b16b7f/src/AnimationInput.ts#L7)
